@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**100** solved · 85 problems · 0 labs · 15 math
+**101** solved · 85 problems · 0 labs · 16 math
 
 ![Coverage](./coverage.svg)
 
@@ -111,6 +111,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tokens at Matched Accuracy](https://www.deep-ml.com/math-problems/143) | easy | 2026-10-08 | [solution](math/0143-tokens-at-matched-accuracy) |
 | [Why Minibatches: Gradient Variance vs Batch Size](https://www.deep-ml.com/math-problems/130) | easy | 2026-09-24 | [solution](math/0130-why-minibatches-gradient-variance-vs-batch-size) |
 | [Kernel Fusion Arithmetic: Bytes Saved and Launches Avoided](https://www.deep-ml.com/math-problems/173) | medium | 2026-09-29 | [solution](math/0173-kernel-fusion-arithmetic-bytes-saved-and-launches-avoided) |
+| [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-11-22 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Quantized KV: Scale, Zero-Point, and Extra Bytes](https://www.deep-ml.com/math-problems/69) | medium | 2026-09-27 | [solution](math/0069-quantized-kv-scale-zero-point-and-extra-bytes) |
 | [Speculative Decoding: Expected Accepted Tokens and Speedup](https://www.deep-ml.com/math-problems/168) | medium | 2026-09-26 | [solution](math/0168-speculative-decoding-expected-accepted-tokens-and-speedup) |
 | [Speculative Speedup as a Geometric Series](https://www.deep-ml.com/math-problems/65) | medium | 2026-10-01 | [solution](math/0065-speculative-speedup-as-a-geometric-series) |
