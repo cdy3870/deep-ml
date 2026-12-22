@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**101** solved · 85 problems · 0 labs · 16 math
+**102** solved · 85 problems · 0 labs · 17 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -113,6 +113,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Kernel Fusion Arithmetic: Bytes Saved and Launches Avoided](https://www.deep-ml.com/math-problems/173) | medium | 2026-09-29 | [solution](math/0173-kernel-fusion-arithmetic-bytes-saved-and-launches-avoided) |
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-11-22 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Quantized KV: Scale, Zero-Point, and Extra Bytes](https://www.deep-ml.com/math-problems/69) | medium | 2026-09-27 | [solution](math/0069-quantized-kv-scale-zero-point-and-extra-bytes) |
+| [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-12-22 | [solution](math/0031-regularization-and-generalization) |
 | [Speculative Decoding: Expected Accepted Tokens and Speedup](https://www.deep-ml.com/math-problems/168) | medium | 2026-09-26 | [solution](math/0168-speculative-decoding-expected-accepted-tokens-and-speedup) |
 | [Speculative Speedup as a Geometric Series](https://www.deep-ml.com/math-problems/65) | medium | 2026-10-01 | [solution](math/0065-speculative-speedup-as-a-geometric-series) |
 | [Tensor Parallelism: Communication per Layer and When It Pays](https://www.deep-ml.com/math-problems/167) | medium | 2026-09-26 | [solution](math/0167-tensor-parallelism-communication-per-layer-and-when-it-pays) |
