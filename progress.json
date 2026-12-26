@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:31:07.865Z",
+  "generated_at": "2026-12-26T18:33:09.547Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -1292,6 +1292,19 @@
       "path": "math/0031-regularization-and-generalization",
       "first_solved_at": "2026-12-22T17:31:07.202Z",
       "last_pushed_at": "2026-12-22T17:31:07.202Z"
+    },
+    "lab:9": {
+      "kind": "lab",
+      "id": "9",
+      "title": "Design Your Own Activation Function",
+      "difficulty": "easy",
+      "category": "Activation Functions",
+      "url": "https://www.deep-ml.com/labs/9",
+      "path": "labs/0009-design-your-own-activation-function",
+      "first_solved_at": "2026-12-26T18:33:08.861Z",
+      "last_pushed_at": "2026-12-26T18:33:08.861Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
