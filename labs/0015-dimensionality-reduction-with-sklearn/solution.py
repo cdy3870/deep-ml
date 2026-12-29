@@ -2,6 +2,7 @@ import numpy as np
 # You can use sklearn! For example:
 from sklearn.decomposition import PCA
 # from sklearn.random_projection import GaussianRandomProjection
+from sklearn.decomposition import TruncatedSVD
 
 class MyReducer:
     """
@@ -19,7 +20,8 @@ class MyReducer:
     def __init__(self):
         self.n_components = 10
         # Initialize your reducer here
-        self.pca = PCA(n_components=self.n_components, svd_solver="full", random_state=42)    
+        # self.pca = PCA(n_components=self.n_components, svd_solver="full", random_state=42)    
+        self.pca = TruncatedSVD(n_components=self.n_components, random_state=42)   
     def fit(self, X):
         """
         Learn the reduction from training data.
