@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**104** solved · 85 problems · 1 labs · 18 math · 0 intuition
+**105** solved · 85 problems · 2 labs · 18 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -103,6 +103,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Design Your Own Activation Function](https://www.deep-ml.com/labs/9) | easy | 2026-12-26 | [solution](labs/0009-design-your-own-activation-function) |
+| [Dimensionality Reduction with Sklearn](https://www.deep-ml.com/labs/15) | easy | 2026-12-29 | [solution](labs/0015-dimensionality-reduction-with-sklearn) |
 
 ## Math
 
